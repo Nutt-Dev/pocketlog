@@ -32,7 +32,7 @@
 ### ขั้นตอนการติดตั้ง
 1. **Clone โปรเจกต์ลงเครื่อง:**
    ```bash
-   git clone https://github.com/nuttarin-projects/pocketlog.git
+   git clone https://github.com/Nutt-Dev/pocketlog.git
    cd pocketlog
    ```
 
